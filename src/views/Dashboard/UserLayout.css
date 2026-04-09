@@ -1,0 +1,111 @@
+.userLayoutRoot{
+  min-height: 100vh;
+  background: var(--main-bg, #fff);
+  color: #111827;
+}
+
+.userTopbar{
+  position: fixed;
+  top: 0;
+  z-index: 20;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(17, 24, 39, 0.08);
+  width: 100%;
+}
+
+.userHamburger{
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid rgba(17, 24, 39, 0.10);
+  background: #ffffff;
+  color: #111827;
+  font-size: 20px;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.userHamburger:hover{
+  background: rgba(17, 24, 39, 0.04);
+}
+
+.userTopbarTitle{
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: 0.2px;
+}
+
+.userTopbarRight{
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.userCollapseBtn{
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid rgba(17, 24, 39, 0.10);
+  background: #ffffff;
+  cursor: pointer;
+  font-weight: 700;
+}
+.userCollapseBtn:hover{
+  background: rgba(17, 24, 39, 0.04);
+}
+
+.userLayoutShell{
+  display: flex;
+  min-height: 100vh;
+  padding-top: 56px;
+}
+
+.userMain{
+  flex: 1;
+  min-width: 0;
+  background: var(--main-bg, #fff);
+}
+
+.userMainInner{
+  padding: 22px;
+  min-width: 0;
+}
+
+.userOverlay{
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(0,0,0,0.45);
+  border: 0;
+  padding: 0;
+}
+
+@media (min-width: 768px){
+  .userTopbar{
+    display: none;
+  }
+  .userHamburger{
+    display: none;
+  }
+  .userMainInner{
+    padding: 28px;
+  }
+  .userLayoutShell{
+    padding-top: 0;
+  }
+}
+
+@media (max-width: 767px){
+  .userMainInner{
+    padding: 16px;
+  }
+}
+

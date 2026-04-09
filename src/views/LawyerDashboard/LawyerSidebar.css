@@ -1,0 +1,229 @@
+.lawyerSidebar{
+  background: var(--sidebar-bg, #2B2B2B);
+  color: #ffffff;
+  width: 260px;
+  flex: 0 0 auto;
+  height: 100vh;
+  position: sticky;
+  top: 0;
+  border-right: 1px solid rgba(255,255,255,0.06);
+  transition: width 0.3s ease-in-out;
+  z-index: 10;
+}
+
+.lawyerSidebarInner{
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 18px;
+  gap: 14px;
+}
+
+.lawyerSidebarTop{
+  display: flex;
+  justify-content: flex-end;
+  min-height: 12px;
+}
+
+.lawyerSidebarClose{
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.12);
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+  font-size: 22px;
+  cursor: pointer;
+}
+.lawyerSidebarClose:hover{
+  background: rgba(255,255,255,0.10);
+}
+
+.lawyerSidebarProfile{
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 4px;
+}
+
+.lawyerSidebarAvatar{
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+}
+
+.lawyerSidebarAvatarImg{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.lawyerSidebarAvatarFallback{
+  font-weight: 800;
+  letter-spacing: 0.6px;
+}
+
+.lawyerSidebarProfileMeta{
+  min-width: 0;
+}
+
+.lawyerSidebarName{
+  font-family: "Playfair Display", serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lawyerSidebarEdit{
+  border: 0;
+  background: transparent;
+  padding: 0;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #9CA3AF;
+  cursor: pointer;
+  text-align: left;
+}
+.lawyerSidebarEdit:hover{
+  color: #d1d5db;
+}
+.lawyerSidebarEditAccent{
+  color: #60a5fa;
+}
+
+.lawyerSidebarNav{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lawyer-link{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: rgba(255,255,255,0.92);
+  transition: background-color 0.2s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.lawyer-link:hover{
+  background: rgba(255,255,255,0.08);
+  transform: translateX(2px);
+}
+
+.lawyer-link--active,
+.active-link{
+  background: rgba(255,255,255,0.12);
+  color: #ffffff;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.18) inset;
+}
+
+.lawyerSidebarIcon{
+  width: 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 auto;
+  font-size: 16px;
+}
+
+.lawyerSidebarLabel{
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.lawyerSidebarFooter{
+  margin-top: auto;
+}
+
+.lawyerSidebarLogout{
+  width: 100%;
+  background-color: rgba(255,255,255,0.08);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+}
+
+.lawyerSidebarLogout:hover{
+  background-color: rgba(255,255,255,0.14);
+}
+
+/* Offcanvas / mobile */
+.lawyerSidebar--offcanvas{
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  z-index: 60;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+  box-shadow: none;
+}
+
+.lawyerSidebar--offcanvas.lawyerSidebar--open{
+  transform: translateX(0);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.35);
+}
+
+.lawyerSidebar--offcanvas.lawyerSidebar--closed{
+  transform: translateX(-100%);
+}
+
+/* Docked should always be visible on desktop, but keep class for consistency */
+.lawyerSidebar--docked{
+  transform: translateX(0);
+}
+
+/* Desktop collapsible (icons-only) */
+.lawyerSidebar--collapsed{
+  width: 84px;
+}
+
+.lawyerSidebar--collapsed .lawyerSidebarProfileMeta{
+  display: none;
+}
+
+.lawyerSidebar--collapsed .lawyerSidebarLabel{
+  display: none;
+}
+
+.lawyerSidebar--collapsed .lawyerSidebarInner{
+  padding: 18px 12px;
+}
+
+.lawyerSidebarHeader{
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  height: 50px;        /* fixed header space */
+  flex-shrink: 0;
+}  
+.lawyerSidebarDivider{
+  height: 1px;
+  background: rgba(255,255,255,0.08);
+  margin: 6px 0;
+}
+.lawyerSidebarFooter{
+  margin-top: auto;
+}
+
+.logoutIcon{
+  margin-left: 100px;
+  font-size: 16px;
+  align-items: flex-end;
+}
